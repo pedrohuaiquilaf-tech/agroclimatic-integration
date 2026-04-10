@@ -1,0 +1,162 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{40CC469E-EF42-422F-902D-3CE836353C55}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>Inguz.Win.AgroclimaticoIntegracion</RootNamespace>
+    <AssemblyName>winAgroclimaticoIntegracion</AssemblyName>
+    <TargetFrameworkVersion>v4.5.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+    <SccProjectName>SAK</SccProjectName>
+    <SccLocalPath>SAK</SccLocalPath>
+    <SccAuxPath>SAK</SccAuxPath>
+    <SccProvider>SAK</SccProvider>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>x64</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="blAgroclimaticoIntegracion, Version=1.0.0.452, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>G:\Mi unidad\Desarrollo\Proyectos Inguz - Fuentes\DLL\45\blAgroclimaticoIntegracion.dll</HintPath>
+    </Reference>
+    <Reference Include="Inguz.Net">
+      <HintPath>..\..\DLL\45\Inguz.Net.dll</HintPath>
+    </Reference>
+    <Reference Include="Newtonsoft.Json, Version=6.0.0.0, Culture=neutral, PublicKeyToken=30ad4fe6b2a6aeed, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\DLL\45\Newtonsoft.Json.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.configuration" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.ServiceProcess" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="fAsignarSensorToFarm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="fAsignarSensorToFarm.Designer.cs">
+      <DependentUpon>fAsignarSensorToFarm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="fConfiguracionEMA.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="fConfiguracionEMA.Designer.cs">
+      <DependentUpon>fConfiguracionEMA.cs</DependentUpon>
+    </Compile>
+    <Compile Include="fGenerarArchivosManual.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="fGenerarArchivosManual.Designer.cs">
+      <DependentUpon>fGenerarArchivosManual.cs</DependentUpon>
+    </Compile>
+    <Compile Include="fConsultarServicio.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="fConsultarServicio.Designer.cs">
+      <DependentUpon>fConsultarServicio.cs</DependentUpon>
+    </Compile>
+    <Compile Include="fParametrosAPI.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="fParametrosAPI.Designer.cs">
+      <DependentUpon>fParametrosAPI.cs</DependentUpon>
+    </Compile>
+    <Compile Include="fParametrosGenerales.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="fParametrosGenerales.Designer.cs">
+      <DependentUpon>fParametrosGenerales.cs</DependentUpon>
+    </Compile>
+    <Compile Include="mdiPrincipal.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="mdiPrincipal.Designer.cs">
+      <DependentUpon>mdiPrincipal.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="UI\ComboboxItem.cs" />
+    <Compile Include="UI\ListItem.cs" />
+    <EmbeddedResource Include="fAsignarSensorToFarm.resx">
+      <DependentUpon>fAsignarSensorToFarm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="fConfiguracionEMA.resx">
+      <DependentUpon>fConfiguracionEMA.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="fGenerarArchivosManual.resx">
+      <DependentUpon>fGenerarArchivosManual.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="fConsultarServicio.resx">
+      <DependentUpon>fConsultarServicio.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="fParametrosAPI.resx">
+      <DependentUpon>fParametrosAPI.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="fParametrosGenerales.resx">
+      <DependentUpon>fParametrosGenerales.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="mdiPrincipal.resx">
+      <DependentUpon>mdiPrincipal.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config">
+      <SubType>Designer</SubType>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="Data\" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

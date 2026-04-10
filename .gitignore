@@ -1,0 +1,137 @@
+# Visual Studio
+.vs/
+.vscode/
+.idea/
+*.suo
+*.user
+*.sln.docstates
+
+# Build results
+[Dd]ebug/
+[Dd]ebugPublic/
+[Rr]elease/
+[Rr]eleases/
+x64/
+x86/
+[Ww][Ii][Nn]32/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+bld/
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+
+# NuGet
+*.nupkg
+*.snupkg
+*.nuget.props
+*.nuget.targets
+
+# Visual Studio cache
+.vs/
+
+# Rider IDE
+.idea/
+*.sln.iml
+*.sln.iml
+.vs/**
+
+# ReSharper
+_ReSharper*/
+*.resharper
+*.resharper.user
+
+# Visual Studio Code
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# Environment and Configuration
+config/appsettings.json
+config/appsettings.local.json
+App.config.local
+web.config.local
+*.local.config
+
+# Data Files (Contains sensitive information)
+Data/
+/Data/
+/config/Data/
+/src/*/Data/
+*.json.bak
+*.json.backup
+
+# Secrets and credentials
+secrets/
+.env
+.env.local
+.env.*.local
+appsettings.Development.json
+
+# Logs
+*.log
+logs/
+**/log/
+**/logs/
+
+# Temporary files
+*.tmp
+*.temp
+*~
+*.bak
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+.cache
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+
+# Git
+.git/
+.gitignore.bak
+.gitattributes
+
+# Node modules (if present)
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Package Manager Lock Files (optional, uncomment if used)
+# package-lock.json
+# yarn.lock
+
+# Test Results
+TestResults/
+*.trx
+*.coverage
+
+# Deployment and Release
+publish/
+PublishProfiles/
+*.PublishSettings
+
+# Database
+*.mdf
+*.ldf
+*.ndf
+
+# Custom Excludes
+.git/
+.gitignore.bak
+PublishProfiles/
+
+# Sensitive file patterns
+*.apikey
+*.secret
+*.key
+*.pem
+*.pfx
+*.cer

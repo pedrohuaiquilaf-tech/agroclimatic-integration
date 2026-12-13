@@ -433,11 +433,6 @@ namespace Inguz.BL.AgroclimaticoIntegracion
             if (listR.Count == 0) throw new Exception("Configuración inexistente para API");
             var url = listR[0].IPoURL + "/" + pathService;
             string responseBody = string.Empty;
-            //string apiKey = "vges3pyub2maootogmtmrdhdvtb6by5w";
-            //string secretKey = "ldp8c5dy66qqwnowtdvexnhe9rlmpzve";
-            //double ts = Math.Round(Util.convertirFechaToTSUnix(DateTime.Now, false));
-
-            //var url = "https://api.weatherlink.com/v2" + "/stations?api-key=" + apiKey + "&t=" + ts.ToString() + "&api-signature=" + ComputeHash(secretKey, "api-key" + apiKey + "t" + ts.ToString());
             try
             {
                 var request = (HttpWebRequest)WebRequest.Create(url);

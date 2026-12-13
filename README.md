@@ -248,6 +248,8 @@ Keeping authentication logic in the HTTP pipeline ensures every request is signe
 
 Built as a freelance project for an agricultural services company in Chile. The system ran in production processing data from 30+ automatic weather stations across vineyard and crop zones.
 
+> **Portfolio note:** this repository is a sanitized re-implementation written for portfolio purposes. It is based on my own original work, including the `Inguz.Net` helper library I created for the consultancy Inguz, and contains no client code, credentials or data.
+
 **Author:** [Pedro Huaiquilaf](https://github.com/pedrohuaiquilaf-tech) — Senior API & Web Services Developer
 
 ---

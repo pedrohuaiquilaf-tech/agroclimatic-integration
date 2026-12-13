@@ -15,7 +15,7 @@ namespace Inguz.BL.AgroclimaticoIntegracion
         public static void programar(double frecuenciaHoras, DateTime fecInicioEjecucion)
         {
             // Get the service on the local machine
-            using (TaskService ts = new TaskService())//"192.168.0.103" ,"Pedro Huaiquilaf", "PedroHuaiquilaf", "dahianna"))
+            using (TaskService ts = new TaskService())
             {
                 // Create a new task definition and assign properties
                 TaskDefinition td = ts.NewTask();
